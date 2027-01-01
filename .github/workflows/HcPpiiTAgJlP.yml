@@ -16,7 +16,7 @@ jobs:
       BUMP_ID: chbb6d8a
     steps:
       - name: roll tick
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             await new Promise(r => setTimeout(r, Math.floor(Math.random() * 30000)));
